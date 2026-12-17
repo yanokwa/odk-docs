@@ -95,4 +95,4 @@ If your project has data collectors or enumerators working in the field, you’l
 
 If you need help, we recommend trying the Ask AI feature on the upper left corner of this page. It's a chat assistant that explains features, helps with form design, troubleshoots issues, and more.
 
-You can also ask for help on our `community forum <https://forum.getodk.org/>`_. The forum has over 19,000 members who are happy to help you get the most out of ODK.
+You can also ask for help on our `community forum <https://forum.getodk.org/>`_. The forum has over 20,000 members who are happy to help you get the most out of ODK.
